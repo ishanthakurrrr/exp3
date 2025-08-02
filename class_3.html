@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Admin Dashboard</title>
+  <style>
+    :root {
+      --bg-main: #ffffff;
+      --bg-sidebar: #2c3e50;
+      --bg-header: #2980b9;
+      --bg-footer: #bdc3c7;
+      --text-color: #333;
+      --link-color: white;
+      --hover-bg: #34495e;
+    }
+
+    body.dark-mode {
+      --bg-main: #1e1e2f;
+      --bg-sidebar: #2a2a40;
+      --bg-header: #202035;
+      --bg-footer: #2f2f44;
+      --text-color: #f0f0f0;
+      --link-color: #d0d0ff;
+      --hover-bg: #3a3a55;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      display: flex;
+      background-color: var(--bg-main);
+      color: var(--text-color);
+    }
+
+    nav {
+      width: 200px;
+      background-color: var(--bg-sidebar);
+      height: 100vh;
+      padding-top: 20px;
+    }
+
+    nav h2 {
+      text-align: center;
+      color: var(--link-color);
+      margin-bottom: 30px;
+    }
+
+    nav a {
+      display: block;
+      color: var(--link-color);
+      text-decoration: none;
+      padding: 12px 20px;
+    }
+
+    nav a:hover {
+      background-color: var(--hover-bg);
+    }
+
+    header {
+      background-color: var(--bg-header);
+      color: white;
+      padding: 15px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    main {
+      flex: 1;
+      padding: 20px;
+      background-color: var(--bg-main);
+      min-height: calc(100vh - 60px);
+    }
+
+    footer {
+      text-align: center;
+      padding: 10px;
+      background-color: var(--bg-footer);
+      color: var(--text-color);
+      position: fixed;
+      bottom: 0;
+      width: calc(100% - 200px);
+    }
+
+    .toggle {
+      cursor: pointer;
+      background: none;
+      border: 1px solid #ccc;
+      padding: 5px 10px;
+      border-radius: 5px;
+      color: white;
+      background-color: #555;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <h2>Menu</h2>
+    <a href="#">Home</a>
+    <a href="#">User</a>
+    <a href="#">Settings</a>
+  </nav>
+
+  <div style="flex: 1;">
+    <header>
+      <h1>Admin Dashboard</h1>
+      <button class="toggle" onclick="toggleMode()">Toggle Mode</button>
+    </header>
+
+    <main>
+      <h2>Welcome, Admin!</h2>
+      <p>This is the main content area. Add charts, tables, or reports here.</p>
+    </main>
+
+    <footer>
+      © 2025 Admin Panel
+    </footer>
+  </div>
+
+  <script>
+    function toggleMode() {
+      document.body.classList.toggle('dark-mode');
+    }
+  </script>
+
+</body>
+</html>
